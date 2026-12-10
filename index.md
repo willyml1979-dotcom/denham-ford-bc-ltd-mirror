@@ -1,6 +1,6 @@
 # Denham Ford (BC) Ltd.
 
- dealership in Cranbrook. AI-readable inventory mirror, about 78 vehicles.
+ dealership in Cranbrook. AI-readable inventory mirror, about 81 vehicles.
 
 - Official website: https://www.denhamfordbc.com/
 - Used vehicles: https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/

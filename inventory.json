@@ -1,7 +1,7 @@
 {
   "dealership": "Denham Ford Bc Ltd",
-  "generated_at": "2026-12-10T10:21:27",
-  "vehicle_count": 78,
+  "generated_at": "2026-12-10T10:24:28",
+  "vehicle_count": 81,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -501,28 +501,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Bronco Sport Big Bend 4x4 w/ Convenience Package!",
-      "vin": "3FMCR9BN4TRE87557",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/c47a951b9640.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "unknown",
-      "price": 38098.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Bronco Sport Badlands 4x4 w/ Sasquatch Package!",
-      "vin": "3FMCR9DA7TRE84968",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/7f7101546a87.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "unknown",
-      "price": 50631.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Bronco Sport Big Bend 4x4 w/ Black Diamond Package!",
       "vin": "3FMCR9BN6TRE87320",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/6433954ec5e5.html",
@@ -530,29 +508,29 @@
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "unknown",
-      "price": 40123.0,
+      "price": 38623.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Bronco Sport Big Bend 4x4 w/ Blac Diamond Package!+ GET 0% UP TO 72 MONTH",
+      "name": "2026 Ford Bronco Sport Big Bend 4x4 w/ Blac Diamond Package!",
       "vin": "3FMCR9BN5TRE96252",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/74bef0859798.html",
       "year": 2026,
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "unknown",
-      "price": 43973.0,
+      "price": 38723.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Bronco Sport Big Bend 4x4 w/ Convenience Package!+ GET 0% UP TO 72 MONTHS",
+      "name": "2026 Ford Bronco Sport Big Bend 4x4 w/ Convenience Package!",
       "vin": "3FMCR9BN4TRF12926",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/99a0460ba568.html",
       "year": 2026,
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "unknown",
-      "price": 42785.0,
+      "price": 37535.0,
       "price_currency": "CAD"
     },
     {
@@ -596,7 +574,7 @@
       "make": "Ford",
       "model": "Bronco",
       "condition": "unknown",
-      "price": 66571.0,
+      "price": 65321.0,
       "price_currency": "CAD"
     },
     {
@@ -607,7 +585,7 @@
       "make": "Ford",
       "model": "Bronco",
       "condition": "unknown",
-      "price": 68867.0,
+      "price": 67617.0,
       "price_currency": "CAD"
     },
     {
@@ -618,7 +596,7 @@
       "make": "Ford",
       "model": "Bronco",
       "condition": "unknown",
-      "price": 67063.0,
+      "price": 65813.0,
       "price_currency": "CAD"
     },
     {
@@ -699,39 +677,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Expedition Platinum Max w/ Ultimate Package!",
-      "vin": "1FMJK1MGXTEA44229",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/2faf4f8fdf67.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Expedition",
-      "condition": "unknown",
-      "price": 111630.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Explorer Active AWD",
-      "vin": "1FMUK8DH6TGC18705",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/3529bd36da83.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "unknown",
-      "price": 54925.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Explorer ST Line AWD w/ Premium Package!",
-      "vin": "1FMUK8KHXTGB37807",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/b27bc52616eb.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "unknown",
-      "price": 65263.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Explorer Tremor AWD w/ Tremor Ultimate Package!",
       "vin": "1FMWK8JC4TGC10507",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/02a3c0a3a310.html",
@@ -740,17 +685,6 @@
       "model": "Explorer",
       "condition": "unknown",
       "price": 72279.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Explorer Platinum AWD w/ Lux Package!",
-      "vin": "1FMUK8HH5TGC34548",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/4cf258e2f13b.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "unknown",
-      "price": 67373.0,
       "price_currency": "CAD"
     },
     {
@@ -787,36 +721,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 Lariat Supercrew 4x4 w/ Black Appearance Package+ GET 0% UP TO 60 MONTHS!!",
-      "vin": "1FTFW5L85TKF21957",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/0185470e7f26.html",
+      "name": "2026 Ford F-150 Tremor Supercrew 4x4 402A Package!",
+      "vin": "1FTFW4L8XTFB10153",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/d0b50f5d4dab.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
       "condition": "unknown",
-      "price": 86019.0,
+      "price": 83313.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 XLT Supercrew 4x4 w/ Black Appearance Package+ GET 0% UP TO 72 MONTHS!!",
+      "name": "2026 Ford F-150 XLT Supercrew 4x4 w/ Black Appearance Package!",
+      "vin": "1FTFW3LD6TFA45759",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/2e84c686153b.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "unknown",
+      "price": 71705.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150 XLT Supercrew 4x4 w/ Black Appearance Package!",
+      "vin": "1FTEW3LPXTKD58732",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/5660735e2632.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "unknown",
+      "price": 64053.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150 XLT Supercrew 4x4 w/ Black Appearance Package",
       "vin": "1FTFW3L82TKF21676",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/85a4649bca52.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
       "condition": "unknown",
-      "price": 79465.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford F-150 XLT Supercrew 4x4 w/ Black Appearance Package!+ GET 0% UP TO 72 MONTHS!!",
-      "vin": "1FTFW3L87TKF01942",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/9f5f1cd86b73.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "unknown",
-      "price": 80831.0,
+      "price": 68965.0,
       "price_currency": "CAD"
     },
     {
@@ -861,6 +806,94 @@
       "model": "F-150",
       "condition": "unknown",
       "price": 85345.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150 Xl",
+      "vin": "1FTEX1LPXTKF41436",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/d24792a001ab.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "unknown",
+      "price": 64190.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150 Lariat",
+      "vin": "1FTFW5L83TKF63642",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/42d1fd9230c4.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "unknown",
+      "price": 89635.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150 Lariat",
+      "vin": "1FTFW5L82TKF64362",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/2f836f414a6b.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "unknown",
+      "price": 89635.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150 Xl",
+      "vin": "1FTEX1LP5TKF43952",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/6ffcb6147d79.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "unknown",
+      "price": 64190.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sport Big Bend 4x4 w/ Cold Weather Packahge!",
+      "vin": "3FMCR9BN5VRE04169",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/eaad2c55b790.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "unknown",
+      "price": 38870.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorer Tremor",
+      "vin": "1FMWK8JC0VGA36826",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/261c95f7addc.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "unknown",
+      "price": 76692.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 Tremor",
+      "vin": "1FTFW4L86VFA19237",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/9c03072b98b8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "unknown",
+      "price": 89900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150 XLT",
+      "vin": "1FTFW3L51VFA10428",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/inventory/95bb815195b2.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "unknown",
+      "price": 87660.0,
       "price_currency": "CAD"
     }
   ]
