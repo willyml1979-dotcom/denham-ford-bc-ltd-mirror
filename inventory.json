@@ -1,7 +1,7 @@
 {
   "dealership": "Denham Ford Bc Ltd",
-  "generated_at": "2026-11-17T17:42:44",
-  "vehicle_count": 76,
+  "generated_at": "2026-12-10T10:21:27",
+  "vehicle_count": 78,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -13,7 +13,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 58995.0,
+      "price": 56995.0,
       "price_currency": "CAD"
     },
     {
@@ -24,18 +24,7 @@
       "make": "Ford",
       "model": "Bronco",
       "condition": "used",
-      "price": 49995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford Escape Platinum AWD w/ Tech Package + 3.99% FINANCING AVAILABLE!",
-      "vin": "1FMCU9JZ9PUA19616",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/5acf36bcf55e.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 33995.0,
+      "price": 46995.0,
       "price_currency": "CAD"
     },
     {
@@ -94,6 +83,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Ford Expedition Limited 4x4",
+      "vin": "1FMJU2A84REA45320",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/ef65bd74ecc1.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Expedition",
+      "condition": "used",
+      "price": 54995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Ford F-150 Tremor Supercrew 4x4 + 3.99% FINANCING AVAILABLE!",
       "vin": "1FTFW4L88RFA78814",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/16b45e42e11b.html",
@@ -108,17 +108,6 @@
       "name": "2024 Ford F-150 XLT Supercrew 4x4 w/ Black Appearance Package! + 3.99% FINANCING AVAILABLE!",
       "vin": "1FTEW3LPXRFB09848",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/644f35533098.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 59995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 XLT Supercrew 4x4 w/ Black Appearance Package! + 3.99% FINANCING AVAILABLE!!",
-      "vin": "1FTFW3L84RFA38546",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/2428877949e3.html",
       "year": 2024,
       "make": "Ford",
       "model": "F-150",
@@ -145,7 +134,7 @@
       "make": "Toyota",
       "model": "Tacoma",
       "condition": "used",
-      "price": 51995.0,
+      "price": 49995.0,
       "price_currency": "CAD"
     },
     {
@@ -157,6 +146,28 @@
       "model": "Pacifica",
       "condition": "used",
       "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Ford Bronco Big Bend 4x4 w/ Black Diamond Package!",
+      "vin": "1FMEE7BH7SLA69235",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/a0cdba531c10.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "used",
+      "price": 50995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Ford Bronco Big Bend 4x4 w/ Black Diamond Package!",
+      "vin": "1FMEE7BH2SLA80482",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/17ae2a055b95.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "used",
+      "price": 50995.0,
       "price_currency": "CAD"
     },
     {
@@ -182,9 +193,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford Escape Platinum AWD",
-      "vin": "1FMCU9JA7SUB24495",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/c4672ced7769.html",
+      "name": "2025 Ford Escape Platinum AWD + 3.99% FINANCING AVAILABLE!",
+      "vin": "1FMCU9JA5SUB38329",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/d6f8db21f238.html",
       "year": 2025,
       "make": "Ford",
       "model": "Escape",
@@ -193,18 +204,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford Escape Platinum AWD",
-      "vin": "1FMCU9JA5SUB24530",
-      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/4d342c079ae9.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 29995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford Expedition Active Max",
+      "name": "2025 Ford Expedition Active Max 4x4",
       "vin": "1FMJK1J85SEA01672",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/231fbb9e7ead.html",
       "year": 2025,
@@ -259,14 +259,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford Explorer Active",
+      "name": "2025 Ford Explorer Active 4x4",
       "vin": "1FMUK8DH7SGA79067",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/3448191962e4.html",
       "year": 2025,
       "make": "Ford",
       "model": "Explorer",
       "condition": "used",
-      "price": 47995.0,
+      "price": 44995.0,
       "price_currency": "CAD"
     },
     {
@@ -281,14 +281,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford F-150 Tremor Supercrew 4x4",
+      "name": "2025 Ford F-150 Tremor Supercrew 4x4 + 3.99% FINANCING AVAILABLE!",
       "vin": "1FTFW4L52SFA84149",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/7cc4383f57e8.html",
       "year": 2025,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 68995.0,
+      "price": 62995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Ford F-150 STX Supercrew 4x4 + 3.99% FINANCING AVAILABLE!",
+      "vin": "1FTEW2LP9SKD50775",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/4cc411708210.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 51995.0,
       "price_currency": "CAD"
     },
     {
@@ -336,7 +347,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Rogue Sv Moonroof",
+      "name": "2025 Nissan Rogue SV AWD w/ Moonroof",
       "vin": "JN8BT3BB1SW162806",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/e65bc96b8b57.html",
       "year": 2025,
@@ -354,7 +365,7 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "used",
-      "price": 32995.0,
+      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
@@ -380,18 +391,29 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 Lariat Supercrew 4x4 w/ Black Appearance Package + 3.99% FINANCING AVAILABLE!!",
+      "name": "2026 Ford Bronco Sport Big Bend 4x4 + 3.99% FINANCING AVAILABLE!",
+      "vin": "3FMCR9BN6TRE31555",
+      "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/62a07255da02.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "used",
+      "price": 31995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150 Lariat Supercrew 4x4 w/ Black Appearance Package! + 3.99% FINANCING AVAILABLE!!",
       "vin": "1FTFW5L84TKE25608",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/bea9fa491c81.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 79995.0,
+      "price": 74995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 Lariat",
+      "name": "2026 Ford F-150 Lariat Supercrew 4x4 + 3.99% FINANCING AVAILABLE!",
       "vin": "1FTFW5L85TFA59358",
       "url": "https://willyml1979-dotcom.github.io/denham-ford-bc-ltd-mirror/used/819bccbfcb59.html",
       "year": 2026,
